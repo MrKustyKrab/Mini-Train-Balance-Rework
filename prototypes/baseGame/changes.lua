@@ -52,19 +52,14 @@ if settings.startup["krt-vanilla-train-research-change"].value ~= "vanilla" then
             
             research_mini.prerequisites = {"automation-2", "engine"}
             research_mini.unit.count = 75
-            table.insert(research_vanilla_fluid.effects,1,{
-                type = "unlock-recipe",
-                recipe = "mini-fluid-wagon"
-            })
-            research_vanilla_fluid.icon = "__Mini_Trains__/data/icons/fluid128.png"
         else
             research_mini.prerequisites = {"logistics-2", "engine"}
-            table.insert(research_vanilla_fluid.effects,1,{
-                type = "unlock-recipe",
-                recipe = "mini-fluid-wagon"
-            })
-            research_vanilla_fluid.icon = "__Mini_Trains__/data/icons/fluid64.png"
         end
+        table.insert(research_vanilla_fluid.effects,1,{
+            type = "unlock-recipe",
+            recipe = "mini-fluid-wagon"
+        })
+        research_vanilla_fluid.icon = "__Mini_Trains__/data/icons/fluid256.png"
     end
 else
     --mash together both technologies
@@ -302,8 +297,8 @@ end
 if settings.startup["krt-vanilla-train-speed-and-power-increase"].value == true then
 
     stats_vanilla_train.max_speed = 2
-    stats_vanilla_train.max_power = "1200kW"
-    stats_vanilla_train.energy_source.effectivity = 1
+    stats_vanilla_train.max_power = "900kW"
+    stats_vanilla_train.energy_source.effectivity = 0.9
     stats_vanilla_cargo.max_speed = 2.5 --fun number, I just realized that 1.2 (vanilla train speed) is 0.6 of 2 (chanaged speed), so I did the same to wagons: 1.5/0.6=2.5 which is funnilly enough a nice number
     stats_vanilla_fluid.max_speed = 2.5
     stats_vanilla_train.air_resistance = 0.0105

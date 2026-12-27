@@ -1,4 +1,4 @@
 require "prototypes.baseGame.changes"
-
--- coming soon:
--- require "prototypes.compatabilityChanges.SpaceAge.changes"
+if mods["space-age"] then
+    require "prototypes.compatabilityChanges.SpaceAge.changes"
+end

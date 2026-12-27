@@ -114,16 +114,16 @@ else data:extend({
             type = "string-setting",
             name = "krt-vanilla-train-recipe-change",
             setting_type = "startup",
-            default_value = "changed",
-            allowed_values = {"vanilla","changed"--[[,"vulcanus"]]}, --for now
+            default_value = "vulcanus",
+            allowed_values = {"vanilla","changed","vulcanus"},
             order = "bab" --9th     it's no fun no more
         },
         {
             type = "string-setting",
             name = "krt-vanilla-train-research-change",
             setting_type = "startup",
-            default_value = "automation",
-            allowed_values = {"vanilla","logistics","automation"--[[,"vulcanus"]]},
+            default_value = "vulcanus",
+            allowed_values = {"vanilla","logistics","automation","vulcanus"},
             order = "bac" --10th
         },
     })
