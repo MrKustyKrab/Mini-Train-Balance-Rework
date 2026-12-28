@@ -4,6 +4,9 @@
 --fuck you ribonnia, DON'T YOINK MY MINI TRAINS, GIVE IT BACK
 
 local technology = data.raw.technology["mini-trains"]
+local recipe_mini_train = data.raw["recipe"]["mini-locomotive"]
+local recipe_mini_fluid = data.raw["recipe"]["mini-fluid-wagon"]
+local recipe_mini_cargo = data.raw["recipe"]["mini-cargo-wagon"]
 
 -- bruh
 technology.research_trigger = nil
@@ -24,3 +27,7 @@ technology.unit = {
     time = 30
 }
 technology.order = "c-g-a"
+--bruh bruh bruh bruh
+recipe_mini_train.results = {{type="item", name="mini-locomotive", amount=1}}
+recipe_mini_cargo.results = {{type="item", name="mini-cargo-wagon", amount=1}}
+recipe_mini_fluid.results = {{type="item", name="mini-fluid-wagon", amount=1}}
