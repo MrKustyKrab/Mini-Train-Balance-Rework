@@ -29,5 +29,8 @@ technology.unit = {
 technology.order = "c-g-a"
 --bruh bruh bruh bruh
 recipe_mini_train.results = {{type="item", name="mini-locomotive", amount=1}}
+recipe_mini_train.surface_conditions = nil
 recipe_mini_cargo.results = {{type="item", name="mini-cargo-wagon", amount=1}}
+recipe_mini_cargo.surface_conditions = nil
 recipe_mini_fluid.results = {{type="item", name="mini-fluid-wagon", amount=1}}
+recipe_mini_fluid.surface_conditions = nil
