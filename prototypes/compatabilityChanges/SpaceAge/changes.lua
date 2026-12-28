@@ -4,11 +4,16 @@ if settings.startup["krt-vanilla-train-research-change"].value == "vulcanus" the
     research_vanilla.prerequisites = {"mini-trains","fluid-wagon","metallurgic-science-pack"}
     research_vanilla.unit.count = 2000
     research_vanilla.unit.time = 30
+    table.insert(research_vanilla.effects,3,{
+        type = "unlock-recipe",
+        recipe = "fluid-wagon"
+    })
     table.insert(research_vanilla.unit.ingredients,{"chemical-science-pack",1})
     table.insert(research_vanilla.unit.ingredients,{"utility-science-pack",1})
     table.insert(research_vanilla.unit.ingredients,{"space-science-pack",1})
     table.insert(research_vanilla.unit.ingredients,{"metallurgic-science-pack",1})
-
+elseif settings.startup["krt-vanilla-train-recipe-change"].value == "vulcanus" then
+    research_vanilla.prerequisites = {"mini-trains","fluid-wagon","metallurgic-science-pack"}
 end
 local recipe_vanilla_train = data.raw["recipe"]["locomotive"]
 local recipe_vanilla_cargo = data.raw["recipe"]["cargo-wagon"]
