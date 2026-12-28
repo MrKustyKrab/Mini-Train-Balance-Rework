@@ -5,6 +5,8 @@
 
 local technology = data.raw.technology["mini-trains"]
 
+-- bruh
+technology.research_trigger = nil
 technology.icon = "__Mini_Trains__/data/icons/tech256.png"
 technology.icon_size = 256
 technology.effects = {
